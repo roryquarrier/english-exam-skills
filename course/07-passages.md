@@ -38,6 +38,10 @@ Kong's culture of giving!
 > sellers off my back. If I don't donate at one MTR station and get the sticker as
 > proof, there'll be them waiting for me at the next station. I seldom look at what
 > charity they're representing.
+>
+> *📝 Note: "there'll be **them** waiting for me" is printed verbatim in the paper —
+> the comment is deliberately colloquial, and it's exactly why Referencing Q4 asks
+> what "them" refers to (answer: the flag sellers / volunteers).*
 
 > **#2 AnnXDD:** It isn't that I don't support charity, I understand they're trying
 > to do a good thing, but the number of flag sellers just always scares me.

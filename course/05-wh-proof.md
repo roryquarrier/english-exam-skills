@@ -94,7 +94,7 @@ categories. Learn the six and you'll find all ten:
 
 | # | Category | The error in the text | Fix |
 |---|---|---|---|
-| 1 | **Verb form / tense** | Children's handwriting **has get** so bad | **got** |
+| 1 | **Verb form / tense** | Children's handwriting **has get** so bad | **got** *(the paper's marking used **gotten** — both are correct)* |
 | 2 | **Pronoun agreement** | lessons to fix **them** *(= handwriting, singular)* | **it** |
 | 3 | **Subject–verb agreement** | The increased use … **have** caused | **has** |
 | 4 | **Adverb form** | write too **fastly** | **fast** |
