@@ -1,0 +1,358 @@
+{
+ "_note": "Quiz bank for the English Paper A exam-skills course, built from the marked 2026-27 UT1 DS4 paper. 'answer' is a 0-based index into options.",
+ "step-01": {
+  "title": "Step 1 — Comprehension",
+  "questions": [
+   {
+    "q": "'Suggest TWO reasons.' How many reasons should you write?",
+    "options": [
+     "One, but a long one",
+     "Two — marks equal the number of things asked for",
+     "As many as you can",
+     "Three, to be safe"
+    ],
+    "answer": 1,
+    "why": "2 marks = 2 ideas. Extra reasons earn nothing and waste time."
+   },
+   {
+    "q": "A question asks for 'ONE piece of evidence'. Which answer is real evidence?",
+    "options": [
+     "Some people commented that it was annoying",
+     "A survey found that 93.7% of people had donated to charity",
+     "Many people think it is unfair",
+     "The writer disagrees with flag days"
+    ],
+    "answer": 1,
+    "why": "Evidence = a fact: a number, survey or measurable result. Comments are opinions — remember the paper's note: 'WE NEED FACTS!'"
+   },
+   {
+    "q": "The section says 'Answer in COMPLETE SENTENCES' and gives 2 language marks. That means…",
+    "options": [
+     "grammar does not matter",
+     "your sentence grammar is worth marks even when the idea is right",
+     "you may write notes",
+     "short answers are fine"
+    ],
+    "answer": 1,
+    "why": "Two marks are allocated to language quality — a right idea in a broken sentence still loses marks."
+   },
+   {
+    "q": "Why is it usually safer to use the passage's own words?",
+    "options": [
+     "It looks longer",
+     "You cannot be marked wrong for the writer's own wording",
+     "It saves ink",
+     "The examiner prefers handwriting"
+    ],
+    "answer": 1,
+    "why": "Lifting the text's words avoids paraphrase errors and matches the mark scheme."
+   },
+   {
+    "q": "Q7 asks 'How is Jack1010's reason different from the writer's?' Which word forces the comparison?",
+    "options": [
+     "because",
+     "whereas",
+     "also",
+     "firstly"
+    ],
+    "answer": 1,
+    "why": "'whereas' (or 'while') sets two viewpoints side by side in one sentence and usually earns both marks."
+   },
+   {
+    "q": "Your answer is perfect — but for a different question. What happens?",
+    "options": [
+     "Full marks",
+     "Zero, or close to it",
+     "Half marks",
+     "The examiner guesses what you meant"
+    ],
+    "answer": 0,
+    "why": "Answer the question that was asked. This was the single most common cause of lost marks on the paper."
+   }
+  ]
+ },
+ "step-02": {
+  "title": "Step 2 — Referencing & Vocabulary",
+  "questions": [
+   {
+    "q": "In Passage 1 line 5, what does 'these methods' refer to?",
+    "options": [
+     "online donations and shopping centres",
+     "telethons and flag days",
+     "MTR stations",
+     "the readers' comments"
+    ],
+    "answer": 1,
+    "why": "'Other fundraising activities include telethons and flag days… All these methods offer quick, convenient ways…'"
+   },
+   {
+    "q": "In 'the hard work that flag day volunteers put in… Their dedicated efforts make me believe…', what does 'Their' refer to?",
+    "options": [
+     "the readers",
+     "flag day volunteers (flag sellers)",
+     "disaster victims",
+     "the organisers"
+    ],
+    "answer": 1,
+    "why": "'Their' points back to the flag day volunteers. Too vague an answer ('people') loses the mark."
+   },
+   {
+    "q": "The meaning given is 'watched carefully'. Which word from the text fits?",
+    "options": [
+     "looked",
+     "observed",
+     "stared",
+     "glanced"
+    ],
+    "answer": 1,
+    "why": "Match the DEGREE of meaning: 'watched carefully' → observed. 'Looked' is too weak."
+   },
+   {
+    "q": "The meaning is 'lacking careful consideration'. Which word fits?",
+    "options": [
+     "tempting",
+     "impulsive",
+     "thoughtful",
+     "dedicated"
+    ],
+    "answer": 1,
+    "why": "'To prevent IMPULSIVE buying, just carry a small amount of money with you.'"
+   },
+   {
+    "q": "Referencing answers should be…",
+    "options": [
+     "a full sentence",
+     "the exact noun phrase it refers to",
+     "a paragraph",
+     "your opinion"
+    ],
+    "answer": 1,
+    "why": "A noun phrase, precise enough that you could slot it into the sentence. Name WHICH people."
+   },
+   {
+    "q": "The best test for a referencing answer is…",
+    "options": [
+     "does it sound clever?",
+     "put it into the sentence — does it read naturally?",
+     "is it long?",
+     "does it use difficult words?"
+    ],
+    "answer": 1,
+    "why": "The fill-in-the-blank test: '…volunteers put in to raise money. Flag day volunteers' dedicated efforts…' reads naturally → correct."
+   }
+  ]
+ },
+ "step-03": {
+  "title": "Step 3 — True / False",
+  "questions": [
+   {
+    "q": "'The mark for quotation is awarded ONLY when the tick is correct.' What does that mean?",
+    "options": [
+     "You may skip the tick",
+     "A wrong tick means you lose the quotation mark too",
+     "Only quotations are marked",
+     "Ticks are optional"
+    ],
+    "answer": 1,
+    "why": "Get the tick right first — a perfect quote with a wrong tick scores zero."
+   },
+   {
+    "q": "'It is difficult for Hong Kong people to donate' → the paper marked it FALSE. Why?",
+    "options": [
+     "The passage said it is easy",
+     "The passage said nothing",
+     "It was too long",
+     "It was about another country"
+    ],
+    "answer": 0,
+    "why": "'Hong Kong makes it EASY for people to give to charities.' Examiners love testing flipped words."
+   },
+   {
+    "q": "Statement: 'AnnXDD opposes the idea of charitable work.' Answer?",
+    "options": [
+     "True",
+     "False — she supports charity; she's scared by the NUMBER of flag sellers",
+     "Impossible to say",
+     "True, because she complains"
+    ],
+    "answer": 1,
+    "why": "'It isn't that I don't support charity, I understand they're trying to do a good thing.' Distinguish opposing the CAUSE from disliking the METHOD."
+   },
+   {
+    "q": "Statement: 'There are ALWAYS extra costs you have to pay attention to.' Answer?",
+    "options": [
+     "True",
+     "False — the text says there MAY also be additional costs",
+     "True, for phones",
+     "Not stated"
+    ],
+    "answer": 1,
+    "why": "Extreme words (always, never, all, most) usually signal FALSE — check the text's softer wording ('may')."
+   },
+   {
+    "q": "'Most people in Hong Kong have donated money to charity' was TRUE. Which quotation proves it?",
+    "options": [
+     "'That is impressive!'",
+     "'A survey conducted in Hong Kong several years ago found that 93.7% of people had donated to charity.'",
+     "'Hong Kong makes it easy for people to give'",
+     "'Let's be part of Hong Kong's culture of giving!'"
+    ],
+    "answer": 1,
+    "why": "The quotation must contain the number that proves the statement."
+   },
+   {
+    "q": "Before answering, the most useful first step is…",
+    "options": [
+     "write the quotation you remember",
+     "underline the keyword that decides true/false (often an extreme word)",
+     "count the marks",
+     "read the next question"
+    ],
+    "answer": 1,
+    "why": "Find the decisive word, locate the matching lines, then decide."
+   }
+  ]
+ },
+ "step-04": {
+  "title": "Step 4 — Tenses",
+  "questions": [
+   {
+    "q": "'It ______ (happen) long ago when the young Ariana Grande watched Wicked for the first time.'",
+    "options": [
+     "happens",
+     "happened",
+     "has happened",
+     "was happening"
+    ],
+    "answer": 1,
+    "why": "'long ago' = a finished time in the past → simple past."
+   },
+   {
+    "q": "'Whether it is a Broadway show or a big movie, Ariana ______ (enjoy) this magical story since her childhood.'",
+    "options": [
+     "enjoyed",
+     "has enjoyed",
+     "enjoys",
+     "was enjoying"
+    ],
+    "answer": 1,
+    "why": "'since her childhood' links the past to now → present perfect (has/have + past participle)."
+   },
+   {
+    "q": "'While the directors ______ (observe) her on set, Ariana was working tirelessly.'",
+    "options": [
+     "observed",
+     "were observing",
+     "have observed",
+     "observe"
+    ],
+    "answer": 1,
+    "why": "'while' = two long actions at the same moment → past continuous for both."
+   },
+   {
+    "q": "'Ariana always ______ (expect) high standards from herself in every project.' The paper corrected 'expect' to…",
+    "options": [
+     "expects",
+     "expected",
+     "has expected",
+     "is expecting"
+    ],
+    "answer": 0,
+    "why": "Present simple with he/she/it needs the -s. The red pen changed 'expect' to 'expects' — two marks lost on this rule alone."
+   },
+   {
+    "q": "'In the coming years, she ______ (focus) on writing new music.'",
+    "options": [
+     "focused",
+     "focuses",
+     "will focus",
+     "has focused"
+    ],
+    "answer": 2,
+    "why": "'in the coming years' = future → will + verb."
+   },
+   {
+    "q": "'Since the movie came out in 2024, millions of fans ______ (watch) her magical performance.'",
+    "options": [
+     "watched",
+     "have watched",
+     "watch",
+     "were watching"
+    ],
+    "answer": 1,
+    "why": "'Since' + an event in the past → present perfect: the watching continues up to now."
+   }
+  ]
+ },
+ "step-05": {
+  "title": "Step 5 — Wh-questions & Proofreading",
+  "questions": [
+   {
+    "q": "The answer is a PERSON ('my brother taught me'). Which question word?",
+    "options": [
+     "How",
+     "Who",
+     "Whose",
+     "Which"
+    ],
+    "answer": 1,
+    "why": "Person → Who. The paper's red pen changed 'How' to 'Who'."
+   },
+   {
+    "q": "The answer is a PRICE. Which is correct?",
+    "options": [
+     "How much does your class cost?",
+     "How much is your lesson?",
+     "How many is your lesson?",
+     "What price your lesson?"
+    ],
+    "answer": 1,
+    "why": "Both are grammatical English, but the question was about a lesson, so the word 'lesson' must appear: 'How much is your lesson?'"
+   },
+   {
+    "q": "Which sentence has a complete, correct word order?",
+    "options": [
+     "When did wake up?",
+     "When you settle your meals?",
+     "When did you wake up?",
+     "When you did wake up?"
+    ],
+    "answer": 2,
+    "why": "Pattern: question word + auxiliary + SUBJECT + verb. 'When did you wake up?'"
+   },
+   {
+    "q": "In proofreading, a MISSING word is marked by…",
+    "options": [
+     "underlining the word",
+     "putting a ^ where it belongs and writing the word in the blank",
+     "writing X through a word",
+     "rewriting the whole line"
+    ],
+    "answer": 1,
+    "why": "Three types: wrong word = underline; missing word = ^; extra word = X. Marks are lost for marking it wrongly."
+   },
+   {
+    "q": "'Teenagers write too fastly.' Which category of error is this?",
+    "options": [
+     "missing word",
+     "adverb form — the correct word is 'fast'",
+     "extra word",
+     "punctuation"
+    ],
+    "answer": 1,
+    "why": "'Fastly' isn't standard; 'fast' is both adjective and adverb. One of the six categories to scan for."
+   },
+   {
+    "q": "'…screens widely replaced traditional activities' → the error and fix are…",
+    "options": [
+     "extra word: delete 'widely'",
+     "missing word: screens HAVE widely replaced",
+     "wrong tense: replaced → replace",
+     "no error"
+    ],
+    "answer": 1,
+    "why": "A missing auxiliary. The 'missing word' trick: read it slowly and listen for the gap."
+   }
+  ]
+ }
+}
